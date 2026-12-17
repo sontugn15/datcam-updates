@@ -1,7 +1,7 @@
-3.4
+3.5
 https://raw.githubusercontent.com/sontugn15/datcam-updates/main/DatCam-2021.dll
-a236738afd9c917a07e71531e1ccca4c13961a98815b61ca7f61682aab39a78d
+53b5df3c3d407530db34736ab099363b7aa1769123db8637b8983451e3ed6abb
 https://raw.githubusercontent.com/sontugn15/datcam-updates/main/DatCam-2025.dll
-120c346fc2ce7fbbf49c1c289e76d6d26019b5b7e550cbc643f3af21a68ffe75
+e48f6b57c6a4fec1f10412d3bd944d06084431d9446702bffd33ee7a35dbe826
 https://raw.githubusercontent.com/sontugn15/datcam-updates/main/DatCam-2024.dll
-a585bb901f22c0ad76a316e983f969742466888616b40bee7b4f1cbc53e9dd0d
+2f4d8585da87ee0464656bd60d95e6380558aed23155f45ae52cedd9146662b0
